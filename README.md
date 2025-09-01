@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Mathieu Barleon
 
-🎓 **Second-year student and teaching assistant at Epitech Strasbourg**  
+🎓 **Third-year student and teaching assistant at Epitech Strasbourg**  
 🔬 Passionate about programming, networking, and IT systems
 
 ---
