@@ -39,4 +39,8 @@
 
 ---
 
+## ℹ️ Info
+
+- My public projects are available on [my GitHub organization](https://github.com/mbarleon-org)
+
 _Thanks for visiting my profile!_
