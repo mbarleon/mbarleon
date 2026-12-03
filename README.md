@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Mathieu Barleon
 
-🎓 **Third-year student and teaching assistant at Epitech Strasbourg**  
+🎓 **Fourth-year student and teaching assistant at Epitech Strasbourg**  
 🔬 Passionate about programming, networking, and IT systems
 
 ---
@@ -26,7 +26,7 @@
 
 ## 🚀 About Me
 
-- 🔭 Currently studying at Epitech Strasbourg
+- 🔭 Currently studying Artificial Intelligence abroad at Università degli studi di Modena e Reggio Emilia
 - 🌱 Always learning new technologies and best coding practices
 - 🤝 Open to collaboration on C/C++/Python and networking projects
 
